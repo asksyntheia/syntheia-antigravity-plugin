@@ -49,7 +49,7 @@ then revoke the Antigravity connection. You can also disable or uninstall the pl
 | Area | What the agent can do |
 |---|---|
 | Documents | List and find documents, filter them by tag, upload PDF and Word files, check indexing status, download a document |
-| Questions and search | Answer from the clause text of one document, a group of documents or the whole workspace, and search for provisions across the workspace |
+| Questions and search | Answer from the clause text of one document, a group of documents or the whole workspace, and search for provisions by meaning or by exact wording |
 | Instant Compare | Redline two versions of a document, list the changes, reopen, export, rename and delete saved comparisons |
 | Workspaces and account | Show the signed-in account, list workspaces, switch workspace, create and update workspaces |
 
