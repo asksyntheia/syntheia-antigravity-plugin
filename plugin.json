@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "syntheia",
   "displayName": "Syntheia",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Ask questions across your contracts and get answers quoted from the clause text, find provisions, and redline documents in your Syntheia workspace.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
